@@ -1,0 +1,34 @@
+﻿Folder PATH listing for volume New Volume
+Volume serial number is BE4D-17AE
+D:.
+|   App.css
+|   App.jsx
+|   index.css
+|   main.jsx
+|   structure.txt
+|   
++---assets
+|       family_lake.jpg
+|       family_track.jpg
+|       hiking.jpg
+|       Logo.jpeg
+|       mountain.jpg
+|       temple.jpg
+|       Treak.jpg
+|       
++---components
+|       Footer.jsx
+|       Navbar.jsx
+|       WAFab.jsx
+|       
++---data
+|       data.js
+|       
+\---pages
+        AboutPage.jsx
+        ContactPage.jsx
+        DetailPage.jsx
+        HomePage.jsx
+        PackagesPage.jsx
+        
+
